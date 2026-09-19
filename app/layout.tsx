@@ -126,7 +126,7 @@ const jsonLdOrganization = {
     "postalCode": "90067",
     "addressCountry": "US"
   },
-  "telephone": "+1-123-456-7890",
+  "telephone": "+92-309-2031857",
   "priceRange": "$$",
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",

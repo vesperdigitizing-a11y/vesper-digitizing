@@ -5,7 +5,7 @@
 // can show its own relevant quotes while the component stays identical.
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 import SectionHeading from "./SectionHeading";
 import ScrollReveal from "./ScrollReveal";
 import TiltCard from "./TiltCard";

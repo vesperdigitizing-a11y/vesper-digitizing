@@ -1,6 +1,6 @@
 "use client";
 import { ArrowRight } from "./icons";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 
 export default function StoreNewsletter() {
   return (

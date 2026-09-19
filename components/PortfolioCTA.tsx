@@ -1,6 +1,6 @@
 import { ArrowRight, Phone } from "./icons";
 import ScrollReveal from "./ScrollReveal";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 
 export default function PortfolioCTA() {
   return (

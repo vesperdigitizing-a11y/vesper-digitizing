@@ -1,4 +1,4 @@
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 import { Target, Eye, Diamond } from "./icons";
 import ScrollReveal from "./ScrollReveal";
 
@@ -28,7 +28,7 @@ export default function AboutStory() {
           {/* Left: Team photo - zoomed to cover border */}
           <ScrollReveal variant="left">
             <div className="group relative aspect-[4/3] overflow-hidden rounded-2xl ring-1 ring-[#e5e7eb] transition-all duration-500 hover:ring-[#c8102e]/30 hover:shadow-2xl translate-y-0 hover:-translate-y-2">
-              <Image
+              <OptimizedImage
                 src="/images/aboutTeam.webp"
                 alt="Vesper Digitizing Team"
                 fill

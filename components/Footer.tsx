@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 import {
   Mail,
   Phone,
@@ -215,16 +215,10 @@ export default function Footer() {
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#c8102e] transition-transform duration-300 group-hover:scale-110" />
                 <span className="space-y-0.5">
                   <a
-                    href="tel:+121334567890"
+                    href="tel:+923092031857"
                     className="block transition-colors duration-300 hover:text-[#c8102e] focus:outline-none focus:text-[#c8102e]"
                   >
-                    +1 (213) 456-7890
-                  </a>
-                  <a
-                    href="tel:+19876543210"
-                    className="block transition-colors duration-300 hover:text-[#c8102e] focus:outline-none focus:text-[#c8102e]"
-                  >
-                    +1 (987) 654-3210
+                    0309 2031857
                   </a>
                 </span>
               </li>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect, useCallback } from "react";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 import Link from "next/link";
 import AddToCartButton from "./AddToCartButton";
 import { BUNDLES, formatPrice } from "@/lib/products";

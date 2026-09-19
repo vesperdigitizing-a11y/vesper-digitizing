@@ -2,7 +2,7 @@ import ScrollReveal from "./ScrollReveal";
 import MagneticButton from "./MagneticButton";
 import AnimatedCounter from "./AnimatedCounter";
 import { ArrowRight, Clock, Refresh, ShieldCheck, Globe, Star } from "./icons";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 
 // Default badges data (used by Home page)
 const DEFAULT_BADGES = [
@@ -105,7 +105,7 @@ export default function Hero({
   return (
     <section className="relative overflow-hidden bg-white pb-0 hero-mesh">
       {/* CRISP SHARP IMAGE */}
-      <Image
+      <OptimizedImage
         src={image}
         alt={imageAlt}
         fill

@@ -1,13 +1,13 @@
 import { ArrowRight, Phone } from "./icons";
 import ScrollReveal from "./ScrollReveal";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 
 export default function ContactCTA() {
   return (
     <section className="relative overflow-hidden w-full flex items-center min-h-[250px]">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
-        <Image
+        <OptimizedImage
           src="/images/ctabg/contactcta.webp"
           alt=""
           fill
@@ -42,7 +42,7 @@ export default function ContactCTA() {
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </a>
               <a
-                href="tel:+12134567890"
+                href="tel:+923092031857"
                 className="inline-flex h-11 items-center justify-center gap-2 whitespace-nowrap rounded-md border-2 border-white/90 bg-white/20 backdrop-blur-[2px] px-6 text-sm font-semibold uppercase tracking-wide text-white shadow-md transition-all hover:bg-white/30 hover:scale-105"
               >
                 <Phone className="h-4 w-4" />

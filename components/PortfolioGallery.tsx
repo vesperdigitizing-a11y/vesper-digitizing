@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 import { ArrowRight } from "./icons";
 import ScrollReveal from "./ScrollReveal";
 import ImagePreviewModal, { type PreviewImage } from "./ImagePreviewModal";

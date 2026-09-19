@@ -7,7 +7,7 @@ import {
   Star,
   User,
 } from "./icons";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 
 const FEATURE_BADGES = [
   { icon: Download, label: "Instant", sub: "Download" },

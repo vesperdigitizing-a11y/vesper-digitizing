@@ -1,7 +1,7 @@
 import { ArrowRight, Clock, Refresh, ShieldCheck, Globe, Star } from "./icons";
 import ScrollReveal from "./ScrollReveal";
 import AnimatedCounter from "./AnimatedCounter";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 
 const BADGES = [
   { icon: Clock, title: "24 Hours", sub: "Delivery" },

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, useRef, useCallback } from "react";
-import Image from "next/image";
+import NextImage from "next/image";
 import { ChevronLeft, ChevronRight } from "./icons";
 
 export type PreviewImage = {
@@ -29,6 +29,7 @@ export default function ImagePreviewModal({
   const [isDragging, setIsDragging] = useState(false);
   const dragStart = useRef({ x: 0, y: 0 });
   const imageContainerRef = useRef<HTMLDivElement>(null);
+const modalRef = useRef<HTMLDivElement>(null);
 
   // Sync state with initialIndex when modal opens
   useEffect(() => {
@@ -49,6 +50,42 @@ export default function ImagePreviewModal({
     return () => {
       document.body.style.overflow = "";
     };
+  }, [isOpen]);
+
+  // Focus management: move focus into modal when opened and restore when closed
+  useEffect(() => {
+    if (isOpen && modalRef.current) {
+      const previouslyFocused = document.activeElement as HTMLElement;
+      modalRef.current.focus();
+      return () => {
+        previouslyFocused?.focus();
+      };
+    }
+  }, [isOpen]);
+
+  // Simple focus trap inside modal
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleTab = (e: KeyboardEvent) => {
+      if (e.key !== "Tab") return;
+      const focusable = modalRef.current?.querySelectorAll<HTMLElement>('button, [href], input, select, textarea, [tabindex]:not([tabindex]="-1")');
+      if (!focusable || focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey) {
+        if (document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        }
+      } else {
+        if (document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    };
+    document.addEventListener('keydown', handleTab);
+    return () => document.removeEventListener('keydown', handleTab);
   }, [isOpen]);
 
   const handleNext = useCallback(() => {
@@ -82,6 +119,18 @@ export default function ImagePreviewModal({
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [isOpen, onClose, handleNext, handlePrev]);
+// Preload next and previous images for smoother navigation
+useEffect(() => {
+  if (!isOpen) return;
+  const preloadImg = (src: string) => {
+    const img = new Image();
+    img.src = src;
+  };
+  const nextIndex = (currentIndex + 1) % images.length;
+  const prevIndex = (currentIndex - 1 + images.length) % images.length;
+  preloadImg(images[nextIndex].src);
+  preloadImg(images[prevIndex].src);
+}, [isOpen, currentIndex, images]);
 
   if (!isOpen || !images || images.length === 0) return null;
 
@@ -112,7 +161,7 @@ export default function ImagePreviewModal({
   };
 
   return (
-    <div className="fixed inset-0 z-[100] flex flex-col justify-between overflow-hidden bg-black/90 backdrop-blur-md animate-in fade-in duration-300">
+    <div ref={modalRef} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="modal-title" className="fixed inset-0 z-[100] flex flex-col justify-between overflow-hidden bg-black/90 backdrop-blur-md animate-in fade-in duration-300 transition-opacity">
       {/* Backdrop click to close (only if not clicking controls or image) */}
       <div className="absolute inset-0 cursor-default" onClick={onClose} />
 
@@ -122,7 +171,7 @@ export default function ImagePreviewModal({
           <span className="text-[10px] font-bold uppercase tracking-wider text-[#c8102e]">
             {currentImage.category ? currentImage.category.replace("-", " ") : "Embroidery Design"}
           </span>
-          <h3 className="font-display text-sm font-bold sm:text-base">
+          <h3 id="modal-title" className="font-display text-sm font-bold sm:text-base">
             {currentImage.title}
           </h3>
         </div>
@@ -132,7 +181,7 @@ export default function ImagePreviewModal({
           <button
             onClick={toggleZoom}
             className="flex h-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 px-3 text-xs font-semibold text-white/80 transition-all hover:bg-white/10 hover:text-white"
-            title="Toggle Zoom"
+            aria-label={isZoomed ? "Zoom Out" : "Zoom In"}
           >
             {isZoomed ? "Zoom Out" : "Zoom In"}
           </button>
@@ -189,14 +238,14 @@ export default function ImagePreviewModal({
           }}
           onDoubleClick={toggleZoom}
         >
-          <Image
-            src={currentImage.src}
-            alt={currentImage.title}
-            fill
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
-            className="object-contain pointer-events-none"
-            priority
-          />
+          <NextImage
+              src={currentImage.src}
+              alt={currentImage.title}
+              fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
+              className="object-contain pointer-events-none"
+              priority
+            />
         </div>
 
         {/* Navigation - Right Arrow */}

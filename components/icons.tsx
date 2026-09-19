@@ -1,5 +1,5 @@
 import type { SVGProps, ReactElement } from "react";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 
 type IconProps = SVGProps<SVGSVGElement>;
 

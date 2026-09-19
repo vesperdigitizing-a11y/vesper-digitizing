@@ -1,6 +1,6 @@
 import { ArrowRight, Clock, Headset, ShieldCheck } from "./icons";
 import ScrollReveal from "./ScrollReveal";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 
 const BADGES = [
   { icon: Clock, title: "Fast Response", sub: "We reply within 1 hour" },
@@ -11,7 +11,7 @@ const BADGES = [
 export default function ContactHero() {
   return (
     <section className="relative overflow-hidden bg-white hero-mesh">
-      <Image
+      <OptimizedImage
         src="/images/HeroContact.webp"
         alt=""
         fill
@@ -69,7 +69,7 @@ export default function ContactHero() {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a
-              href="tel:+12134567890"
+              href="tel:+923092031857"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-md border-2 border-[#c8102e] bg-white px-6 text-sm font-semibold uppercase tracking-wide text-[#c8102e] transition-all hover:bg-[#c8102e] hover:text-white"
             >
               Call Now

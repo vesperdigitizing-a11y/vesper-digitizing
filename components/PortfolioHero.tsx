@@ -1,7 +1,7 @@
 import { ArrowRight, Trophy, User, Globe, BadgeCheck } from "./icons";
 import ScrollReveal from "./ScrollReveal";
 import AnimatedCounter from "./AnimatedCounter";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 
 const STATS = [
   { icon: Trophy, value: 5000, suffix: "+", label: "Projects" },
@@ -13,7 +13,7 @@ const STATS = [
 export default function PortfolioHero() {
   return (
     <section className="relative overflow-hidden bg-white hero-mesh">
-      <Image
+      <OptimizedImage
         src="/images/HeroPorfolio.webp"
         alt=""
         fill

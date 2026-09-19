@@ -5,6 +5,15 @@
    ============================================================ */
 
 :root {
+  --anim-short: 200ms;
+  --anim-long: 500ms;
+}
+
+/* Focus outline for keyboard navigation */
+button:focus-visible, a:focus-visible {
+  outline: 2px solid var(--vesper-red);
+  outline-offset: 2px;
+}
   --background: #ffffff;
   --foreground: #1a1a1a;
   --vesper-red: #c8102e;

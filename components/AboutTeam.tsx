@@ -1,4 +1,4 @@
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 import { ArrowRight } from "./icons";
 import ScrollReveal from "./ScrollReveal";
 

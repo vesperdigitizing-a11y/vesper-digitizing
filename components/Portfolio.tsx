@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 import SectionHeading from "./SectionHeading";
 import { ArrowRight } from "./icons";
 import ScrollReveal from "./ScrollReveal";

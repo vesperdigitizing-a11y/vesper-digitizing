@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 import Link from "next/link";
 import { useSearchParams, useRouter, usePathname } from "next/navigation";
 import { Search } from "./icons";
@@ -199,7 +199,7 @@ export default function StoreProducts() {
                       className="absolute inset-0 z-0"
                       aria-label={p.name}
                     >
-                      <Image
+                      <OptimizedImage
                         src={p.image}
                         alt={p.name}
                         fill

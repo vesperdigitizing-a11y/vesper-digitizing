@@ -11,7 +11,7 @@
 //   • Services dropdown (All Services / Patches / Vectors)
 
 import Link from "next/link";
-import Image from "next/image";
+import OptimizedImage from "./OptimizedImage";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ArrowRight, Cart, Menu } from "./icons";
