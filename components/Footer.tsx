@@ -83,11 +83,12 @@ export default function Footer() {
           <div className="lg:col-span-3 flex flex-col justify-start">
             {/* -mb-4 lagane se extra gap khatam ho jayega */}
             <div className="-mt-3 sm:-mt-4 -mb-3 sm:-mb-4">
-              <Image
+              <OptimizedImage
                 src="/images/LogoTransparent.webp"
                 alt="Vesper Digitizing"
                 width={805}
                 height={310}
+                sizes="(min-width: 640px) 190px, 150px"
                 className="h-14 w-auto object-contain brightness-0 invert sm:h-18 relative right-6 top-[-15px] block"
               />
             </div>

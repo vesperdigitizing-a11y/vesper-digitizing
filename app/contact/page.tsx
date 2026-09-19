@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import heroImage from "@/public/images/HeroContact.webp";
 import ContactForm from "@/components/ContactForm";
 import ContactFeatures from "@/components/ContactFeatures";
 import ContactOffices from "@/components/ContactOffices";
@@ -26,7 +27,7 @@ export default function ContactPage() {
           title={"Lets Create Something Amazing Together"}
           titleHighlight="Amazing Together"
           description="Have a question, need a quote, or want to discuss your project? We are here to help you with the best embroidery digitizing solutions."
-          image="/images/HeroContact.webp"
+          image={heroImage}
           imageAlt="Contact Vesper Digitizing"
           useBackgroundImage={false}
           ctaButtons={[

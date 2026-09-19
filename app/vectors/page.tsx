@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
+import heroImage from "@/public/images/vectorHero1.webp";
 import ScrollReveal from "@/components/ScrollReveal";
 import SectionHeading from "@/components/SectionHeading";
 import ServicesCTA from "@/components/ServicesCTA";
@@ -179,7 +180,7 @@ export default function VectorsPage() {
           title="Vectors That Never Pixelate"
           titleHighlight="Never Pixelate"
           description="Convert any raster image logos, photos, sketches, clip art into clean, scalable vector files. Print at any size without losing quality."
-          image="/images/vectorHero1.webp"
+          image={heroImage}
           imageAlt="Vector Art Services"
           useBackgroundImage={false}
           ctaButtons={[

@@ -102,7 +102,7 @@ export default function StoreBundles() {
                     className="relative aspect-[4/3] w-full overflow-hidden bg-[#f5f5f5]"
                     aria-label={b.name}
                   >
-                    <Image
+                    <OptimizedImage
                       src={b.image}
                       alt={b.name}
                       fill

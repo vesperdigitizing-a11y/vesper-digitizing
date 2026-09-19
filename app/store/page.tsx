@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import dynamic from "next/dynamic";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import heroImage from "@/public/images/HeroStore.webp";
 import StoreCategories from "@/components/StoreCategories";
 import StoreProducts from "@/components/StoreProducts";
 import { type Testimonial } from "@/components/Testimonials";
@@ -65,7 +66,7 @@ export default function StorePage() {
           title={"Premium Designs for Every Stitch and Style"}
           titleHighlight="Stitch and Style"
           description="Explore our exclusive collection of embroidery designs, fonts, and patch packs. Perfect quality, instant download and commercial use included."
-          image="/images/HeroStore.webp"
+          image={heroImage}
           imageAlt="Vesper Store - Shop Designs"
           useBackgroundImage={false}
           ctaButtons={[

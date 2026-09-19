@@ -13,7 +13,7 @@ const BADGES = [
 export default function ServicesHero() {
   return (
     <section className="relative overflow-hidden bg-white hero-mesh">
-      <Image
+      <OptimizedImage
         src="/images/serviceHero.webp"
         alt=""
         fill

@@ -140,11 +140,12 @@ export default function Header() {
             aria-label="Vesper Digitizing home"
             className="group flex shrink-0 items-center transition-transform hover:scale-105"
           >
-            <Image
+            <OptimizedImage
               src="/images/LogoTransparent.webp"
               alt="Vesper Digitizing"
               width={805}
               height={310}
+              sizes="(min-width: 768px) 190px, 150px"
               priority
               className="h-10 w-auto sm:h-14 md:h-18"
             />
@@ -300,11 +301,12 @@ export default function Header() {
         }`}
       >
         <div className="flex items-center justify-between border-b border-[#e5e7eb] px-5 py-4">
-          <Image
+          <OptimizedImage
             src="/images/LogoTransparent.webp"
             alt="Vesper Digitizing"
             width={805}
             height={310}
+            sizes="110px"
             className="h-10 w-auto"
           />
           <button

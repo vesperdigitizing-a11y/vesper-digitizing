@@ -59,7 +59,7 @@ export default function Store() {
                       className="absolute inset-0 z-0"
                       aria-label={p.name}
                     >
-                      <Image
+                      <OptimizedImage
                         src={p.image}
                         alt={p.name}
                         fill

@@ -85,7 +85,7 @@ export default function PatchModal({
                 >
                   {/* Image */}
                   <div className="relative aspect-square overflow-hidden bg-[#f5f5f5]">
-                    <Image
+                    <OptimizedImage
                       src={p.image}
                       alt={p.name}
                       fill

@@ -26,7 +26,7 @@ const AVATAR_COLORS = [
 export default function StoreHero() {
   return (
     <section className="relative overflow-hidden bg-white">
-      <Image
+      <OptimizedImage
         src="/images/HeroStore.webp"
         alt=""
         fill

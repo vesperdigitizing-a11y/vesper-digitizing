@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
+import heroImage from "@/public/images/patchesHero.webp";
 import ScrollReveal from "@/components/ScrollReveal";
 import SectionHeading from "@/components/SectionHeading";
 import ServicesCTA from "@/components/ServicesCTA";
@@ -176,7 +177,7 @@ export default function PatchesPage() {
           title="Patches That Stand Out"
           titleHighlight="Stand Out"
           description="From merrow borders to laser-cut, woven, chenille and PVC we digitize patches in any shape, size, or backing. Wash-tested up to 50 cycles, shipped worldwide."
-          image="/images/patchesHero.webp"
+          image={heroImage}
           imageAlt="Custom Patches Design"
           useBackgroundImage={false}
           ctaButtons={[

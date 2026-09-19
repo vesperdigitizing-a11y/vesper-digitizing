@@ -7,7 +7,7 @@ export default function PortfolioCTA() {
     <section id="quote" className="relative overflow-hidden  flex items-center">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
-        <Image
+        <OptimizedImage
           src="/images/ctabg/portfoliocta.webp"
           alt=""
           fill

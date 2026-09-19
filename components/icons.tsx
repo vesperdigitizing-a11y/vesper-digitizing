@@ -136,7 +136,7 @@ const imgIcon = (src: string, alt: string) =>
   function ImgIcon(props: IconProps) {
     const { className } = props;
     return (
-      <Image
+      <OptimizedImage
         src={src}
         alt={alt}
         width={128}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import heroImage from "@/public/images/HeroImg.webp";
 import Features from "@/components/Features";
 import Services from "@/components/Services";
 import Portfolio from "@/components/Portfolio";
@@ -82,7 +83,7 @@ export default function HomePage() {
           badgeType="dot"
           title={"Precision Digitizing for Premium Embroidery"}
           description="We transform artwork into flawless embroidery files with exceptional stitch quality, fast turnaround and professional support trusted by clients worldwide."
-          image="/images/HeroImg.webp"
+          image={heroImage}
           imageAlt="Vesper Digitizing"
           useBackgroundImage={false}
           ctaButtons={[

@@ -151,7 +151,7 @@ function CategoryCard({
       <Link href={`/portfolio?category=${category.filterSlug}`} scroll={false}>
         <article className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-[#e5e7eb] transition-all duration-500 hover:shadow-2xl cursor-pointer">
           <div className="absolute inset-0">
-            <Image
+            <OptimizedImage
               src={category.image}
               alt={category.tag}
               fill

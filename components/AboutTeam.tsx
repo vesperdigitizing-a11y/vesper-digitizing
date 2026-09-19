@@ -47,7 +47,7 @@ export default function AboutTeam() {
                 {TEAM.map((m) => (
                   <div key={m.name} className="group relative overflow-hidden border-l border-white/10 first:border-l-0 sm:first:border-l p-2">
                     <div className="relative w-full h-full min-h-[280px] sm:min-h-[320px] lg:min-h-[100%] rounded-lg overflow-hidden ring-2 ring-white/20 shadow-xl">
-                      <Image src={m.photo} alt={m.name} fill sizes="(min-width: 640px) 25vw, 50vw" className="object-cover object-top grayscale-[15%] transition-transform duration-500 group-hover:scale-105 group-hover:grayscale-0" />
+                      <OptimizedImage src={m.photo} alt={m.name} fill sizes="(min-width: 640px) 25vw, 50vw" className="object-cover object-top grayscale-[15%] transition-transform duration-500 group-hover:scale-105 group-hover:grayscale-0" />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#c8102e]/50 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
                       <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/70 to-transparent p-3 pt-8 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
                         <h3 className="font-display text-sm font-bold text-white truncate">{m.name}</h3>

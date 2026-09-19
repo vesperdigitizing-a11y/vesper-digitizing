@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import heroImage from "@/public/images/aboutHero.webp";
 import AboutStory from "@/components/AboutStory";
 import AboutStats from "@/components/AboutStats";
 import AboutWhyChoose from "@/components/AboutWhyChoose";
@@ -52,7 +53,7 @@ export default function AboutPage() {
           title={"Crafting Perfection One Stitch at a Time"}
           titleHighlight="Stitch"
           description="At Vesper Digitizing, we turn your ideas into flawless embroidery. With precision, passion, and technology, we deliver digitizing solutions that help your brand stand out."
-          image="/images/aboutHero.webp"
+          image={heroImage}
           imageAlt="About Vesper Digitizing"
           useBackgroundImage={false}
           ctaButtons={[

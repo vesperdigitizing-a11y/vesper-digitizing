@@ -143,7 +143,7 @@ export default function Testimonials({
 
                   <div className="relative mt-6 flex w-full items-center gap-3 border-t border-[#f5f5f5] pt-5">
                     <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full ring-2 ring-[#c8102e]/20 shadow-md transition-transform duration-500 group-hover:scale-110 group-hover:ring-[#c8102e]/40">
-                      <Image
+                      <OptimizedImage
                         src={t.avatar}
                         alt={t.name}
                         fill

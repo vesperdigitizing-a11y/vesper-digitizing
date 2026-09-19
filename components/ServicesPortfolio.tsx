@@ -200,7 +200,7 @@ export default function ServicesPortfolio() {
                   : ""
                 }`}
             >
-              <Image
+              <OptimizedImage
                 src={cat.image}
                 alt={cat.tag}
                 fill

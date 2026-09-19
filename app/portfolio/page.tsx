@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import heroImage from "@/public/images/HeroPorfolio.webp";
 import PortfolioGallery from "@/components/PortfolioGallery";
 import PortfolioFeatures from "@/components/PortfolioFeatures";
 import PortfolioCTA from "@/components/PortfolioCTA";
@@ -34,7 +35,7 @@ export default function PortfolioPage() {
           title={"Stitching Your Ideas Into Perfection"}
           titleHighlight="Perfection"
           description="Explore our recent digitizing projects. Every design is crafted with precision, passion and perfection to make your brand stand out."
-          image="/images/HeroPorfolio.webp"
+          image={heroImage}
           imageAlt="Portfolio - Our Work"
           useBackgroundImage={false}
           ctaButtons={[

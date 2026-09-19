@@ -136,7 +136,7 @@ export default function PortfolioGallery() {
               }}
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#f5f5f5]">
-                <Image
+                <OptimizedImage
                   src={item.image}
                   alt={item.title}
                   fill

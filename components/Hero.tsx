@@ -3,6 +3,8 @@ import MagneticButton from "./MagneticButton";
 import AnimatedCounter from "./AnimatedCounter";
 import { ArrowRight, Clock, Refresh, ShieldCheck, Globe, Star } from "./icons";
 import OptimizedImage from "./OptimizedImage";
+import type { StaticImageData } from "next/image";
+import defaultHeroImage from "@/public/images/HeroImg.webp";
 
 // Default badges data (used by Home page)
 const DEFAULT_BADGES = [
@@ -37,7 +39,10 @@ interface HeroProps {
   title: string;
   titleHighlight?: string;
   description?: string;
-  image?: string;
+  /** Prefer a static import (`import img from "@/public/images/x.webp"`):
+   *  it gives an automatic blur placeholder and an immutable, content-hashed
+   *  URL that browsers and the CDN can cache for a year. */
+  image?: string | StaticImageData;
   imageAlt?: string;
   useBackgroundImage?: boolean;
   ctaButtons?: CTAButton[];
@@ -55,7 +60,7 @@ export default function Hero({
   title,
   titleHighlight = "",
   description = "We transform artwork into flawless embroidery files with exceptional stitch quality, fast turnaround and professional support trusted by clients worldwide.",
-  image = "/images/HeroImg.webp",
+  image = defaultHeroImage,
   imageAlt = "Vesper Digitizing",
   useBackgroundImage = false,
   ctaButtons = [
@@ -73,7 +78,9 @@ export default function Hero({
     return (
       <section
         className="relative overflow-visible bg-white bg-right bg-cover bg-no-repeat hero-mesh lg:bg-center min-h-[600px] lg:min-h-[650px]"
-        style={{ backgroundImage: `url("${image}")` }}
+        style={{
+          backgroundImage: `url("${typeof image === "string" ? image : image.src}")`,
+        }}
       >
         {/* White overlay — mobile/tablet only */}
         <div
@@ -104,12 +111,14 @@ export default function Hero({
 
   return (
     <section className="relative overflow-hidden bg-white pb-0 hero-mesh">
-      {/* CRISP SHARP IMAGE */}
+      {/* LCP image: preloaded from <head> with high fetch priority so it is
+          not queued behind fonts and JS. */}
       <OptimizedImage
         src={image}
         alt={imageAlt}
         fill
-        priority
+        preload
+        fetchPriority="high"
         sizes="100vw"
         className="object-cover object-right z-0"
       />

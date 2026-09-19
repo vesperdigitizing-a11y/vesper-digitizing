@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import heroImage from "@/public/images/serviceHero.webp";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import ServicesProcess from "@/components/ServicesProcess";
 import ServicesPortfolio from "@/components/ServicesPortfolio";
@@ -28,7 +29,7 @@ export default function ServicesPage() {
           title={"Precision That Every Stitch Deserves"}
           titleHighlight="Stitch Deserves"
           description="We deliver exceptional embroidery digitizing with perfect stitch quality, fast turnaround and unmatched customer support trusted by clients worldwide."
-          image="/images/serviceHero.webp"
+          image={heroImage}
           imageAlt="Professional Digitizing Services"
           useBackgroundImage={false}
           ctaButtons={[
