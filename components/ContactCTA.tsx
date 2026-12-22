@@ -42,7 +42,7 @@ export default function ContactCTA() {
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </a>
               <a
-                href="tel:+923092031857"
+                href="tel:+12136358095"
                 className="inline-flex h-11 items-center justify-center gap-2 whitespace-nowrap rounded-md border-2 border-white/90 bg-white/20 backdrop-blur-[2px] px-6 text-sm font-semibold uppercase tracking-wide text-white shadow-md transition-all hover:bg-white/30 hover:scale-105"
               >
                 <Phone className="h-4 w-4" />

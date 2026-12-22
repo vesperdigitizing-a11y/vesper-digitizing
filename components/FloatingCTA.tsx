@@ -49,7 +49,7 @@ export default function FloatingCTA() {
         </Link>
 
         <a
-          href="https://wa.me/923092031857"
+          href="https://wa.me/12136358095"
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => setExpanded(false)}
