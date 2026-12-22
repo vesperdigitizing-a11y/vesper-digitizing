@@ -9,7 +9,7 @@ const CONTACT_INFO = [
   {
     icon: Phone,
     title: "Phone / WhatsApp",
-    lines: ["0309 2031857"],
+    lines: ["0309 2031857", "+1 (213) 635-8095"],
   },
   {
     icon: Mail,

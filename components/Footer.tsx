@@ -221,6 +221,12 @@ export default function Footer() {
                   >
                     0309 2031857
                   </a>
+                  <a
+                    href="tel:+12136358095"
+                    className="block transition-colors duration-300 hover:text-[#c8102e] focus:outline-none focus:text-[#c8102e]"
+                  >
+                    +1 (213) 635-8095
+                  </a>
                 </span>
               </li>
 
