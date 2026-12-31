@@ -33,7 +33,7 @@ const CATEGORIES: Category[] = [
     filterSlug: "cap",
     label: "Cap Digitizing",
     tag: "Cap Digitizing",
-    image: "/images/products/cap-digitizing/cap-embroidery-1.webp",
+    image: "/images/products/cap-digitizing/cap-embroidery-los-angeles-lakers.webp",
     description:
       "Precision cap digitizing with clean stitch-out on curved surfaces.",
   },

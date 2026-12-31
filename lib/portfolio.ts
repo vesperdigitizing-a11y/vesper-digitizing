@@ -24,24 +24,189 @@ export const ITEMS: PortfolioItem[] = [
 
   /* ── Cap Digitizing ── */
   {
-    title: "Cap Digitizing — Sample 1",
+    title: "Cap Digitizing — Script Lettering",
     category: "cap",
-    image: "/images/products/cap-digitizing/cap-embroidery-1.webp",
+    image: "/images/products/cap-digitizing/cap-embroidery-script-lettering-black.webp",
   },
   {
-    title: "Cap Digitizing — Sample 2",
+    title: "Cap Digitizing — New York Graffiti",
     category: "cap",
-    image: "/images/products/cap-digitizing/cap-embroidery-2.webp",
+    image: "/images/products/cap-digitizing/cap-embroidery-new-york-graffiti.webp",
   },
   {
-    title: "Cap Digitizing — Perco Worldwide",
+    title: "Cap Digitizing — Graffiti Crown",
     category: "cap",
-    image: "/images/products/cap-digitizing/cap-embroidery-perco-worldwide.webp",
+    image: "/images/products/cap-digitizing/cap-embroidery-graffiti-crown.webp",
   },
   {
-    title: "Cap Digitizing — Transmateriales",
+    title: "Cap Digitizing — Nuggets Graffiti",
     category: "cap",
-    image: "/images/products/cap-digitizing/cap-embroidery-transmateriales.webp",
+    image: "/images/products/cap-digitizing/cap-embroidery-nuggets-graffiti.webp",
+  },
+  {
+    title: "Cap Digitizing — Gothic Cross",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-gothic-cross.webp",
+  },
+  {
+    title: "Cap Digitizing — Oakland Athletics",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-oakland-athletics.webp",
+  },
+  {
+    title: "Cap Digitizing — Vancouver Grizzlies",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-vancouver-grizzlies.webp",
+  },
+  {
+    title: "Cap Digitizing — Los Angeles Lakers",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-los-angeles-lakers.webp",
+  },
+  {
+    title: "Cap Digitizing — Crab Mascot",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-crab-mascot.webp",
+  },
+  {
+    title: "Cap Digitizing — Raptors Claw Ball",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-raptors-claw-ball.webp",
+  },
+  {
+    title: "Cap Digitizing — XXX Distressed",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-xxx-distressed.webp",
+  },
+  {
+    title: "Cap Digitizing — Expensive Taste",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-expensive-taste.webp",
+  },
+  {
+    title: "Cap Digitizing — Armored Hero",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-armored-hero.webp",
+  },
+  {
+    title: "Cap Digitizing — Braves Tomahawk",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-braves-tomahawk.webp",
+  },
+  {
+    title: "Cap Digitizing — Owl Mascot",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-owl-mascot.webp",
+  },
+  {
+    title: "Cap Digitizing — Joker Smile",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-joker-smile.webp",
+  },
+  {
+    title: "Cap Digitizing — Celtics Graffiti",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-celtics-graffiti.webp",
+  },
+  {
+    title: "Cap Digitizing — Brooklyn",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-brooklyn.webp",
+  },
+  {
+    title: "Cap Digitizing — Miami Heat",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-miami-heat.webp",
+  },
+  {
+    title: "Cap Digitizing — Wolves Graffiti",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-wolves-graffiti.webp",
+  },
+  {
+    title: "Cap Digitizing — Montgomery Kimchi",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-montgomery-kimchi.webp",
+  },
+  {
+    title: "Cap Digitizing — LA Chain Stitch",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-la-chain-stitch.webp",
+  },
+  {
+    title: "Cap Digitizing — San Jose Sharks",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-san-jose-sharks.webp",
+  },
+  {
+    title: "Cap Digitizing — Mighty Ducks",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-mighty-ducks.webp",
+  },
+  {
+    title: "Cap Digitizing — Playing Cards",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-playing-cards.webp",
+  },
+  {
+    title: "Cap Digitizing — Feather K Monogram",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-feather-k-monogram.webp",
+  },
+  {
+    title: "Cap Digitizing — Raptors Claw Ball (Side)",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-raptors-claw-ball-side.webp",
+  },
+  {
+    title: "Cap Digitizing — Three Crosses",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-three-crosses.webp",
+  },
+  {
+    title: "Cap Digitizing — Butterfly Monogram",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-butterfly-monogram.webp",
+  },
+  {
+    title: "Cap Digitizing — Spark Hand",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-spark-hand.webp",
+  },
+  {
+    title: "Cap Digitizing — Portrait Fringe",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-portrait-fringe.webp",
+  },
+  {
+    title: "Cap Digitizing — Montanes Script",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-montanes-script.webp",
+  },
+  {
+    title: "Cap Digitizing — NY Tonal Red",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-ny-tonal-red.webp",
+  },
+  {
+    title: "Cap Digitizing — Skull Outline",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-skull-outline.webp",
+  },
+  {
+    title: "Cap Digitizing — Red Script on Grey",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-red-script-grey.webp",
+  },
+  {
+    title: "Cap Digitizing — Parental Advisory",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-parental-advisory.webp",
+  },
+  {
+    title: "Cap Digitizing — Compton Bandana",
+    category: "cap",
+    image: "/images/products/cap-digitizing/cap-embroidery-compton-bandana.webp",
   },
 
   /* ── Chenille ── */
