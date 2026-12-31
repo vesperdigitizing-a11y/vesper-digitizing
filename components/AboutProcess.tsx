@@ -1,3 +1,4 @@
+import OptimizedImage from "./OptimizedImage";
 import { Upload, Search, PenTool, ShieldCheck, Send, Smile } from "./icons";
 import ScrollReveal from "./ScrollReveal";
 
@@ -8,6 +9,17 @@ const STEPS = [
   { icon: ShieldCheck, title: "Quality Check", desc: "Every file goes through strict quality control." },
   { icon: Send, title: "Delivery", desc: "Receive your files in your desired format." },
   { icon: Smile, title: "Satisfaction", desc: "Your satisfaction is our ultimate success." },
+];
+
+const PRODUCTION_PHOTOS = [
+  {
+    src: "/images/aboutProductionBlack.webp",
+    alt: "Multi-head embroidery machine stitching logos on black shirts",
+  },
+  {
+    src: "/images/aboutProductionRed.webp",
+    alt: "Embroidery machine stitching a white design on red garments",
+  },
 ];
 
 export default function AboutProcess() {
@@ -55,6 +67,36 @@ export default function AboutProcess() {
             ))}
           </ScrollReveal>
         </div>
+
+        {/* Production floor: our files running on the machines */}
+        <ScrollReveal>
+          <div className="mt-16 text-center">
+            <h3 className="font-display text-2xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-3xl">
+              From Our Files to the <span className="text-gradient">Machine</span>
+            </h3>
+            <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-[#6b7280] sm:text-[15px]">
+              Every file we digitize is built to run clean in production — fewer
+              thread breaks, sharp details and consistent results across every
+              head.
+            </p>
+          </div>
+        </ScrollReveal>
+        <ScrollReveal stagger className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
+          {PRODUCTION_PHOTOS.map((photo) => (
+            <div
+              key={photo.src}
+              className="group relative aspect-[4/3] overflow-hidden rounded-2xl ring-1 ring-[#e5e7eb] transition-all duration-500 hover:shadow-2xl hover:ring-[#c8102e]/30"
+            >
+              <OptimizedImage
+                src={photo.src}
+                alt={photo.alt}
+                fill
+                sizes="(max-width: 640px) 100vw, 50vw"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+              />
+            </div>
+          ))}
+        </ScrollReveal>
       </div>
     </section>
   );

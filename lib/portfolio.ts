@@ -7,21 +7,6 @@ export type PortfolioItem = {
 export const ITEMS: PortfolioItem[] = [
   /* ── 3D Puff ── */
   {
-    title: "3D Puff — AC/DC PWR UP Tour",
-    category: "3d-puff",
-    image: "/images/products/3d-puff/acdc-pwr-up-tour-3d-puff.webp",
-  },
-  {
-    title: "3D Puff — NY Monogram Wings",
-    category: "3d-puff",
-    image: "/images/products/3d-puff/ny-monogram-wings-3d-puff.webp",
-  },
-  {
-    title: "3D Puff — Sox Flame",
-    category: "3d-puff",
-    image: "/images/products/3d-puff/sox-flame-3d-puff.webp",
-  },
-  {
     title: "3D Puff — NorCal NAVHDA",
     category: "3d-puff",
     image: "/images/products/3d-puff/norcal-navhda-3d-puff.webp",
@@ -50,6 +35,21 @@ export const ITEMS: PortfolioItem[] = [
     title: "3D Puff — DAM Bullz Bulldog",
     category: "3d-puff",
     image: "/images/products/3d-puff/dam-bullz-bulldog-3d-puff.webp",
+  },
+  {
+    title: "3D Puff — AC/DC PWR UP Tour",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/acdc-pwr-up-tour-3d-puff.webp",
+  },
+  {
+    title: "3D Puff — NY Monogram Wings",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/ny-monogram-wings-3d-puff.webp",
+  },
+  {
+    title: "3D Puff — Sox Flame",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/sox-flame-3d-puff.webp",
   },
 
   /* ── Cap Digitizing ── */
@@ -246,11 +246,6 @@ export const ITEMS: PortfolioItem[] = [
     image: "/images/products/Chenille/chenille-christin-cruz.webp",
   },
   {
-    title: "Chenille — King Varsity Letters",
-    category: "chenille",
-    image: "/images/products/Chenille/chenille-king-varsity-letters.webp",
-  },
-  {
     title: "Chenille — Left Heart",
     category: "chenille",
     image: "/images/products/Chenille/chenille-left-heart.webp",
@@ -295,6 +290,11 @@ export const ITEMS: PortfolioItem[] = [
     category: "chenille",
     image: "/images/products/Chenille/chenille-dog-mascot.webp",
   },
+  {
+    title: "Chenille — King Varsity Letters",
+    category: "chenille",
+    image: "/images/products/Chenille/chenille-king-varsity-letters.webp",
+  },
 
   /* ── Applique ── */
   {
@@ -314,6 +314,56 @@ export const ITEMS: PortfolioItem[] = [
   },
 
   /* ── Custom Patches ── */
+  {
+    title: "Custom Patches — Krapkowice Police (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-krapkowice-police-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Valentina Nutcracker (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-valentina-nutcracker-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Reto Mountain (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-reto-mountain-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Horse Emblem (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-horse-emblem-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Restaurante Portrait (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-restaurante-portrait-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Couple Portrait (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-couple-portrait-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Suited Gentleman (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-suited-gentleman-before-after.webp",
+  },
+  {
+    title: "Custom Patches — The Horrors Persist",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-the-horrors-persist.webp",
+  },
+  {
+    title: "Custom Patches — Max Rocket",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-max-rocket.webp",
+  },
+  {
+    title: "Custom Patches — USA Eagle Flag",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-usa-eagle-flag.webp",
+  },
   {
     title: "Custom Patches — Certified Locally Grown",
     category: "patches",
@@ -373,56 +423,6 @@ export const ITEMS: PortfolioItem[] = [
     title: "Custom Patches — Squirtle Squad",
     category: "patches",
     image: "/images/products/patch-digitizing/patch-squirtle-squad.webp",
-  },
-  {
-    title: "Custom Patches — Krapkowice Police (Before & After)",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-krapkowice-police-before-after.webp",
-  },
-  {
-    title: "Custom Patches — Valentina Nutcracker (Before & After)",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-valentina-nutcracker-before-after.webp",
-  },
-  {
-    title: "Custom Patches — Reto Mountain (Before & After)",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-reto-mountain-before-after.webp",
-  },
-  {
-    title: "Custom Patches — Horse Emblem (Before & After)",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-horse-emblem-before-after.webp",
-  },
-  {
-    title: "Custom Patches — Restaurante Portrait (Before & After)",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-restaurante-portrait-before-after.webp",
-  },
-  {
-    title: "Custom Patches — Couple Portrait (Before & After)",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-couple-portrait-before-after.webp",
-  },
-  {
-    title: "Custom Patches — Suited Gentleman (Before & After)",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-suited-gentleman-before-after.webp",
-  },
-  {
-    title: "Custom Patches — The Horrors Persist",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-the-horrors-persist.webp",
-  },
-  {
-    title: "Custom Patches — Max Rocket",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-max-rocket.webp",
-  },
-  {
-    title: "Custom Patches — USA Eagle Flag",
-    category: "patches",
-    image: "/images/products/patch-digitizing/patch-usa-eagle-flag.webp",
   },
 
   /* ── Left Chest ── */
@@ -650,27 +650,6 @@ export const ITEMS: PortfolioItem[] = [
 
   /* ── Vector Art ── */
   {
-    title: "Vector Art — Cartoon Character Art",
-    category: "vector",
-    image:
-      "/images/products/vector-conversion/vector-cartoon-character-art.webp",
-  },
-  {
-    title: "Vector Art — Pikachu Dragon Art",
-    category: "vector",
-    image: "/images/products/vector-conversion/vector-pikachu-dragon-art.webp",
-  },
-  {
-    title: "Vector Art — Snack Bandit Art",
-    category: "vector",
-    image: "/images/products/vector-conversion/vector-snack-bandit-art.webp",
-  },
-  {
-    title: "Vector Art — Wolf Illustration",
-    category: "vector",
-    image: "/images/products/vector-conversion/vector-wolf-illustration.webp",
-  },
-  {
     title: "Vector Art — Neon Cat",
     category: "vector",
     image: "/images/products/vector-conversion/neon-cat-vector-art.webp",
@@ -739,5 +718,26 @@ export const ITEMS: PortfolioItem[] = [
     title: "Vector Art — Beanie Portrait",
     category: "vector",
     image: "/images/products/vector-conversion/beanie-portrait-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Cartoon Character Art",
+    category: "vector",
+    image:
+      "/images/products/vector-conversion/vector-cartoon-character-art.webp",
+  },
+  {
+    title: "Vector Art — Pikachu Dragon Art",
+    category: "vector",
+    image: "/images/products/vector-conversion/vector-pikachu-dragon-art.webp",
+  },
+  {
+    title: "Vector Art — Snack Bandit Art",
+    category: "vector",
+    image: "/images/products/vector-conversion/vector-snack-bandit-art.webp",
+  },
+  {
+    title: "Vector Art — Wolf Illustration",
+    category: "vector",
+    image: "/images/products/vector-conversion/vector-wolf-illustration.webp",
   },
 ];
