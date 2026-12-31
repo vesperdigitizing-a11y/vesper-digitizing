@@ -21,6 +21,41 @@ export const ITEMS: PortfolioItem[] = [
     category: "3d-puff",
     image: "/images/products/3d-puff/sox-flame-3d-puff.webp",
   },
+  {
+    title: "3D Puff — NorCal NAVHDA",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/norcal-navhda-3d-puff.webp",
+  },
+  {
+    title: "3D Puff — North Face Frontier",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/north-face-frontier-3d-puff.webp",
+  },
+  {
+    title: "3D Puff — Toyota Logo",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/toyota-logo-3d-puff.webp",
+  },
+  {
+    title: "3D Puff — Motorsports Dragon",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/motorsports-dragon-3d-puff.webp",
+  },
+  {
+    title: "3D Puff — Eagle A Monogram",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/eagle-a-monogram-3d-puff.webp",
+  },
+  {
+    title: "3D Puff — DAM Bullz Bulldog",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/dam-bullz-bulldog-3d-puff.webp",
+  },
+  {
+    title: "3D Puff — Number 23",
+    category: "3d-puff",
+    image: "/images/products/3d-puff/number-23-3d-puff.webp",
+  },
 
   /* ── Cap Digitizing ── */
   {
