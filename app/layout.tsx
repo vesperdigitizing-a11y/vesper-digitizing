@@ -143,9 +143,10 @@ const jsonLdOrganization = {
     "closes": "23:59"
   },
   "sameAs": [
-    "https://www.facebook.com/profile.php?id=61584633009301",
-    "https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=4spjm4i",
-    "https://www.threads.com/@vesperdigitizing?invite=0"
+    "https://www.facebook.com/profile.php?id=61594179009467",
+    "https://www.instagram.com/vesperdigitizing",
+    "https://www.threads.com/@vesperdigitizing",
+    "https://www.tiktok.com/@vesperdigitizing"
   ]
 };
 

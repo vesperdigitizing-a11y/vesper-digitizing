@@ -46,19 +46,19 @@ const SOCIALS = [
   {
     Icon: Facebook,
     label: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61584633009301",
+    href: "https://www.facebook.com/profile.php?id=61594179009467",
   },
   {
     Icon: Instagram,
     label: "Instagram",
-    href: "https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=4spjm4i",
+    href: "https://www.instagram.com/vesperdigitizing",
   },
   {
     Icon: Threads,
     label: "Threads",
-    href: "https://www.threads.com/@vesperdigitizing?invite=0",
+    href: "https://www.threads.com/@vesperdigitizing",
   },
-  { Icon: TikTok, label: "TikTok", href: "#" },
+  { Icon: TikTok, label: "TikTok", href: "https://www.tiktok.com/@vesperdigitizing" },
   { Icon: Youtube, label: "YouTube", href: "#" },
 ];
 
