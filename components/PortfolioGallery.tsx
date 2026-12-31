@@ -7,7 +7,13 @@ import { ArrowRight } from "./icons";
 import ScrollReveal from "./ScrollReveal";
 import ImagePreviewModal, { type PreviewImage } from "./ImagePreviewModal";
 
-import { ITEMS, type PortfolioItem } from "@/lib/portfolio";
+import {
+  ITEMS,
+  PORTFOLIO_PRICE,
+  PORTFOLIO_ORIGINAL_PRICE,
+  type PortfolioItem,
+} from "@/lib/portfolio";
+import { formatPrice } from "@/lib/products";
 
 const FILTERS = [
   { label: "All", value: "all" },
@@ -156,10 +162,18 @@ export default function PortfolioGallery() {
                 <div className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-[#c8102e] transition-transform duration-500 group-hover:scale-x-100" />
               </div>
 
-              <div className="flex items-center justify-between px-4 py-3">
+              <div className="flex flex-1 flex-col justify-between gap-2 px-4 py-3">
                 <span className="text-xs font-bold uppercase tracking-wider text-[#1a1a1a] sm:text-sm">
                   {item.title}
                 </span>
+                <div className="flex items-center gap-2">
+                  <span className="font-display text-lg font-extrabold text-[#c8102e]">
+                    {formatPrice(PORTFOLIO_PRICE)}
+                  </span>
+                  <span className="text-xs text-[#9ca3af] line-through">
+                    {formatPrice(PORTFOLIO_ORIGINAL_PRICE)}
+                  </span>
+                </div>
               </div>
             </article>
           ))}

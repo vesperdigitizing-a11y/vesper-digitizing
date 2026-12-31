@@ -4,6 +4,10 @@ export type PortfolioItem = {
   image: string;
 };
 
+/* One flat price shown on every portfolio sample */
+export const PORTFOLIO_PRICE = 2.5;
+export const PORTFOLIO_ORIGINAL_PRICE = 3.5;
+
 export const ITEMS: PortfolioItem[] = [
   /* ── 3D Puff ── */
   {
