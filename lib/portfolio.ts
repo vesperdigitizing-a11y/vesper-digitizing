@@ -275,13 +275,33 @@ export const ITEMS: PortfolioItem[] = [
     category: "chenille",
     image: "/images/products/Chenille/chenille-team-name-patches.webp",
   },
+  {
+    title: "Chenille — Throne",
+    category: "chenille",
+    image: "/images/products/Chenille/chenille-throne.webp",
+  },
+  {
+    title: "Chenille — Gifted Craft",
+    category: "chenille",
+    image: "/images/products/Chenille/chenille-gifted-craft.webp",
+  },
+  {
+    title: "Chenille — Dinero",
+    category: "chenille",
+    image: "/images/products/Chenille/chenille-dinero.webp",
+  },
+  {
+    title: "Chenille — BAM!",
+    category: "chenille",
+    image: "/images/products/Chenille/chenille-bam.webp",
+  },
+  {
+    title: "Chenille — Dog Mascot",
+    category: "chenille",
+    image: "/images/products/Chenille/chenille-dog-mascot.webp",
+  },
 
   /* ── Applique ── */
-  {
-    title: "Applique — Letter M",
-    category: "applique",
-    image: "/images/products/applique/applique-letter-m.webp",
-  },
   {
     title: "Applique — Design 1",
     category: "applique",
@@ -296,11 +316,6 @@ export const ITEMS: PortfolioItem[] = [
     title: "Applique — Design 3",
     category: "applique",
     image: "/images/products/applique/applique-design-3.webp",
-  },
-  {
-    title: "Applique — Design 4",
-    category: "applique",
-    image: "/images/products/applique/applique-design-4.webp",
   },
 
   /* ── Custom Patches ── */
@@ -389,54 +404,133 @@ export const ITEMS: PortfolioItem[] = [
 
   /* ── Jacket Back ── */
   {
-    title: "Jacket Back — Sample 1",
+    title: "Jacket Back — Denim Oni Mask",
     category: "jacket-back",
-    image: "/images/products/jacket-back/jacket-back-1.webp",
+    image: "/images/products/jacket-back/jacket-back-denim-oni-mask.webp",
   },
   {
-    title: "Jacket Back — Sample 2",
+    title: "Jacket Back — Denim Angel & Rose",
     category: "jacket-back",
-    image: "/images/products/jacket-back/jacket-back-2.webp",
+    image: "/images/products/jacket-back/jacket-back-denim-angel-rose.webp",
+  },
+  {
+    title: "Jacket Back — Panther & Hibiscus",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-panther-hibiscus.webp",
+  },
+  {
+    title: "Jacket Back — Western Bull Skull",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-western-bull-skull.webp",
+  },
+  {
+    title: "Jacket Back — Gold Dragon",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-gold-dragon.webp",
+  },
+  {
+    title: "Jacket Back — Crowned Lion",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-crowned-lion.webp",
+  },
+  {
+    title: "Jacket Back — Haunted House",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-haunted-house.webp",
+  },
+  {
+    title: "Jacket Back — Saint George",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-saint-george.webp",
+  },
+  {
+    title: "Jacket Back — Imperial Eagle Hoodie",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-imperial-eagle-hoodie.webp",
+  },
+  {
+    title: "Jacket Back — Gold Eagle White Hoodie",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-gold-eagle-white-hoodie.webp",
+  },
+  {
+    title: "Jacket Back — Gold Eagle Black Hoodie",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-gold-eagle-black-hoodie.webp",
+  },
+  {
+    title: "Jacket Back — Gold Vestment",
+    category: "jacket-back",
+    image: "/images/products/jacket-back/jacket-back-gold-vestment.webp",
   },
 
   /* ── Sleeve Logos ── */
   {
-    title: "Sleeve Logos — Sample 1",
+    title: "Sleeve Logos — Vesper Digitizing",
     category: "shirt-sleeve",
-    image: "/images/products/sleeve-logos/shirt-sleeve-1.webp",
+    image: "/images/products/sleeve-logos/sleeve-logo-vesper-digitizing.webp",
   },
   {
-    title: "Sleeve Logos — Sample 2",
+    title: "Sleeve Logos — Royal Wear",
     category: "shirt-sleeve",
-    image: "/images/products/sleeve-logos/shirt-sleeve-2.webp",
+    image: "/images/products/sleeve-logos/sleeve-logo-royal-wear.webp",
   },
   {
-    title: "Sleeve Logos — Sample 3",
+    title: "Sleeve Logos — Ocean Crew",
     category: "shirt-sleeve",
-    image: "/images/products/sleeve-logos/shirt-sleeve-3.webp",
+    image: "/images/products/sleeve-logos/sleeve-logo-ocean-crew.webp",
   },
   {
-    title: "Sleeve Logos — Sample 4",
+    title: "Sleeve Logos — Eagles",
     category: "shirt-sleeve",
-    image: "/images/products/sleeve-logos/shirt-sleeve-4.webp",
+    image: "/images/products/sleeve-logos/sleeve-logo-eagles.webp",
   },
   {
-    title: "Sleeve Logos — Sample 5",
+    title: "Sleeve Logos — Smart Solutions",
     category: "shirt-sleeve",
-    image: "/images/products/sleeve-logos/shirt-sleeve-5.webp",
+    image: "/images/products/sleeve-logos/sleeve-logo-smart-solutions.webp",
   },
   {
-    title: "Sleeve Logos — Sample 6",
+    title: "Sleeve Logos — Elegant Fashion",
     category: "shirt-sleeve",
-    image: "/images/products/sleeve-logos/shirt-sleeve-6.webp",
+    image: "/images/products/sleeve-logos/sleeve-logo-elegant-fashion.webp",
+  },
+  {
+    title: "Sleeve Logos — Outdoor Gear",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-logo-outdoor-gear.webp",
+  },
+  {
+    title: "Sleeve Logos — Premium Quality",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-logo-premium-quality.webp",
   },
 
   /* ── Towel Digitizing ── */
   {
-    title: "Towel Digitizing — Don Crudo Seafood",
+    title: "Towel Digitizing — Purple Monogram Set",
     category: "towel",
-    image:
-      "/images/products/towel-digitizing/towel-embroidery-don-crudo-seafood.webp",
+    image: "/images/products/towel-digitizing/towel-purple-monogram-set.webp",
+  },
+  {
+    title: "Towel Digitizing — Crown Laurel Monogram",
+    category: "towel",
+    image: "/images/products/towel-digitizing/towel-crown-laurel-monogram.webp",
+  },
+  {
+    title: "Towel Digitizing — Yellow Bat Emblem Set",
+    category: "towel",
+    image: "/images/products/towel-digitizing/towel-yellow-bat-emblem-set.webp",
+  },
+  {
+    title: "Towel Digitizing — Personalized Name Set",
+    category: "towel",
+    image: "/images/products/towel-digitizing/towel-personalized-name-set.webp",
+  },
+  {
+    title: "Towel Digitizing — Fitness Coach",
+    category: "towel",
+    image: "/images/products/towel-digitizing/towel-fitness-coach-black.webp",
   },
 
   /* ── Vector Art ── */

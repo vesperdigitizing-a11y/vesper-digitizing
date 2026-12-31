@@ -21,7 +21,7 @@ const CATEGORIES: Category[] = [
     id: "jacket-back",
     label: "Jacket Back",
     tag: "Jacket Back Embroidery",
-    image: "/images/products/jacket-back/jacket-back-1.webp",
+    image: "/images/products/jacket-back/jacket-back-denim-oni-mask.webp",
     description:
       "Large-format jacket back designs with high stitch count and intricate detail work.",
   },
@@ -52,7 +52,7 @@ const CATEGORIES: Category[] = [
     id: "sleeve-logos",
     label: "Sleeve Logos",
     tag: "Sleeve Logo Digitizing",
-    image: "/images/products/sleeve-logos/shirt-sleeve-1.webp",
+    image: "/images/products/sleeve-logos/sleeve-logo-vesper-digitizing.webp",
     description: "Sleeve logo digitizing with proper density and underlay.",
   },
   {
@@ -74,7 +74,7 @@ const CATEGORIES: Category[] = [
     label: "Towel Digitizing",
     tag: "Towel Digitizing",
     image:
-      "/images/products/towel-digitizing/towel-embroidery-don-crudo-seafood.webp",
+      "/images/products/towel-digitizing/towel-purple-monogram-set.webp",
     description: "Professional towel embroidery digitizing for terry cloth.",
   },
   {
@@ -89,7 +89,7 @@ const CATEGORIES: Category[] = [
     id: "applique",
     label: "Applique",
     tag: "Applique Digitizing",
-    image: "/images/products/applique/applique-letter-m.webp",
+    image: "/images/products/applique/applique-design-2.webp",
     description: "Precision applique digitizing with layered fabric effects.",
   },
 ];

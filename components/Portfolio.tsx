@@ -24,7 +24,7 @@ const CATEGORIES: Category[] = [
     filterSlug: "jacket-back",
     label: "Jacket Back",
     tag: "Jacket Back Embroidery",
-    image: "/images/products/jacket-back/jacket-back-1.webp",
+    image: "/images/products/jacket-back/jacket-back-denim-oni-mask.webp",
     description:
       "Large-format jacket back designs with high stitch count and intricate detail work.",
   },
@@ -69,7 +69,7 @@ const CATEGORIES: Category[] = [
     filterSlug: "applique",
     label: "Applique",
     tag: "Applique Digitizing",
-    image: "/images/products/applique/applique-letter-m.webp",
+    image: "/images/products/applique/applique-design-2.webp",
     description:
       "Creative applique designs with layered fabric and precise stitching.",
   },
@@ -88,7 +88,7 @@ const CATEGORIES: Category[] = [
     label: "Towel Digitizing",
     tag: "Towel Embroidery",
     image:
-      "/images/products/towel-digitizing/towel-embroidery-don-crudo-seafood.webp",
+      "/images/products/towel-digitizing/towel-purple-monogram-set.webp",
     description:
       "Premium towel embroidery for hotels, spas, resorts and hospitality branding.",
   },
@@ -97,7 +97,7 @@ const CATEGORIES: Category[] = [
     filterSlug: "shirt-sleeve",
     label: "Sleeve Logos",
     tag: "Sleeve Logo Digitizing",
-    image: "/images/products/sleeve-logos/shirt-sleeve-1.webp",
+    image: "/images/products/sleeve-logos/sleeve-logo-vesper-digitizing.webp",
     description:
       "Compact sleeve logo digitizing optimized for small embroidery areas.",
   },
