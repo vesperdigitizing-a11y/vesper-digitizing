@@ -51,11 +51,6 @@ export const ITEMS: PortfolioItem[] = [
     category: "3d-puff",
     image: "/images/products/3d-puff/dam-bullz-bulldog-3d-puff.webp",
   },
-  {
-    title: "3D Puff — Number 23",
-    category: "3d-puff",
-    image: "/images/products/3d-puff/number-23-3d-puff.webp",
-  },
 
   /* ── Cap Digitizing ── */
   {
@@ -379,6 +374,56 @@ export const ITEMS: PortfolioItem[] = [
     category: "patches",
     image: "/images/products/patch-digitizing/patch-squirtle-squad.webp",
   },
+  {
+    title: "Custom Patches — Krapkowice Police (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-krapkowice-police-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Valentina Nutcracker (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-valentina-nutcracker-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Reto Mountain (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-reto-mountain-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Horse Emblem (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-horse-emblem-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Restaurante Portrait (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-restaurante-portrait-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Couple Portrait (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-couple-portrait-before-after.webp",
+  },
+  {
+    title: "Custom Patches — Suited Gentleman (Before & After)",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-suited-gentleman-before-after.webp",
+  },
+  {
+    title: "Custom Patches — The Horrors Persist",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-the-horrors-persist.webp",
+  },
+  {
+    title: "Custom Patches — Max Rocket",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-max-rocket.webp",
+  },
+  {
+    title: "Custom Patches — USA Eagle Flag",
+    category: "patches",
+    image: "/images/products/patch-digitizing/patch-usa-eagle-flag.webp",
+  },
 
   /* ── Left Chest ── */
   {
@@ -504,6 +549,76 @@ export const ITEMS: PortfolioItem[] = [
     title: "Sleeve Logos — Premium Quality",
     category: "shirt-sleeve",
     image: "/images/products/sleeve-logos/sleeve-logo-premium-quality.webp",
+  },
+  {
+    title: "Sleeve Logos — Green Panther Logo",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-green-panther-logo.webp",
+  },
+  {
+    title: "Sleeve Logos — Shark Wave Logo",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-shark-wave-logo.webp",
+  },
+  {
+    title: "Sleeve Logos — Headphone Bear Logo",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-headphone-bear-logo.webp",
+  },
+  {
+    title: "Sleeve Logos — Peyton Strong 22",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-peyton-strong-22.webp",
+  },
+  {
+    title: "Sleeve Logos — Ninja Character",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-ninja-character.webp",
+  },
+  {
+    title: "Sleeve Logos — Skateboarder",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-skateboarder.webp",
+  },
+  {
+    title: "Sleeve Logos — I Match Energy",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-i-match-energy.webp",
+  },
+  {
+    title: "Sleeve Logos — I'm OK Cat",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-im-ok-cat.webp",
+  },
+  {
+    title: "Sleeve Logos — Girls Have Super Powers",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-girls-have-super-powers.webp",
+  },
+  {
+    title: "Sleeve Logos — Flame Swordsman",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-flame-swordsman.webp",
+  },
+  {
+    title: "Sleeve Logos — Built Different",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-built-different.webp",
+  },
+  {
+    title: "Sleeve Logos — Steddys",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-steddys.webp",
+  },
+  {
+    title: "Sleeve Logos — Number 23",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-number-23.webp",
+  },
+  {
+    title: "Sleeve Logos — North Face Frontier",
+    category: "shirt-sleeve",
+    image: "/images/products/sleeve-logos/sleeve-patch-north-face-frontier.webp",
   },
 
   /* ── Towel Digitizing ── */
