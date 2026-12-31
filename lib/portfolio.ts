@@ -555,4 +555,74 @@ export const ITEMS: PortfolioItem[] = [
     category: "vector",
     image: "/images/products/vector-conversion/vector-wolf-illustration.webp",
   },
+  {
+    title: "Vector Art — Neon Cat",
+    category: "vector",
+    image: "/images/products/vector-conversion/neon-cat-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Crowned Statue",
+    category: "vector",
+    image: "/images/products/vector-conversion/crowned-statue-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Classical Bust",
+    category: "vector",
+    image: "/images/products/vector-conversion/classical-bust-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Cyberpunk Elder",
+    category: "vector",
+    image: "/images/products/vector-conversion/cyberpunk-elder-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Panther Stained Glass",
+    category: "vector",
+    image: "/images/products/vector-conversion/panther-stained-glass-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Roaring Panther",
+    category: "vector",
+    image: "/images/products/vector-conversion/roaring-panther-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Bearded Statue with Sunglasses",
+    category: "vector",
+    image: "/images/products/vector-conversion/bearded-statue-sunglasses-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Sunset Kayak",
+    category: "vector",
+    image: "/images/products/vector-conversion/sunset-kayak-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Blue Sea God",
+    category: "vector",
+    image: "/images/products/vector-conversion/blue-sea-god-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Fire Panther",
+    category: "vector",
+    image: "/images/products/vector-conversion/fire-panther-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Storm God",
+    category: "vector",
+    image: "/images/products/vector-conversion/storm-god-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Flame Profile",
+    category: "vector",
+    image: "/images/products/vector-conversion/flame-profile-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Underwater Portrait",
+    category: "vector",
+    image: "/images/products/vector-conversion/underwater-portrait-vector-art.webp",
+  },
+  {
+    title: "Vector Art — Beanie Portrait",
+    category: "vector",
+    image: "/images/products/vector-conversion/beanie-portrait-vector-art.webp",
+  },
 ];
