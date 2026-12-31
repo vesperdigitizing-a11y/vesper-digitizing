@@ -51,7 +51,7 @@ const CATEGORIES: Category[] = [
     filterSlug: "left-chest",
     label: "Left Chest",
     tag: "Left Chest Logo",
-    image: "/images/products/left-chest/left-chest-1.webp",
+    image: "/images/products/left-chest/left-chest-wolf-mascot.webp",
     description:
       "Small, clean left chest logos perfect for corporate and casual wear.",
   },

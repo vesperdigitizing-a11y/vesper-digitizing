@@ -44,7 +44,7 @@ const CATEGORIES: Category[] = [
     id: "left-chest",
     label: "Left Chest",
     tag: "Left Chest Logo",
-    image: "/images/products/left-chest/left-chest-1.webp",
+    image: "/images/products/left-chest/left-chest-wolf-mascot.webp",
     description:
       "Compact left chest logos optimized for small embroidery areas.",
   },

@@ -367,39 +367,24 @@ export const ITEMS: PortfolioItem[] = [
 
   /* ── Left Chest ── */
   {
-    title: "Left Chest — Sample 1",
+    title: "Left Chest — Wolf Mascot",
     category: "left-chest",
-    image: "/images/products/left-chest/left-chest-1.webp",
+    image: "/images/products/left-chest/left-chest-wolf-mascot.webp",
   },
   {
-    title: "Left Chest — Sample 2",
+    title: "Left Chest — Eagle Contractors Group",
     category: "left-chest",
-    image: "/images/products/left-chest/left-chest-2.webp",
+    image: "/images/products/left-chest/left-chest-eagle-contractors-group.webp",
   },
   {
-    title: "Left Chest — Sample 3",
+    title: "Left Chest — Academy Crest",
     category: "left-chest",
-    image: "/images/products/left-chest/left-chest-3.webp",
+    image: "/images/products/left-chest/left-chest-academy-crest.webp",
   },
   {
-    title: "Left Chest — Sample 4",
+    title: "Left Chest — Conquista & La Negra",
     category: "left-chest",
-    image: "/images/products/left-chest/left-chest-4.webp",
-  },
-  {
-    title: "Left Chest — Sample 5",
-    category: "left-chest",
-    image: "/images/products/left-chest/left-chest-5.webp",
-  },
-  {
-    title: "Left Chest — Sample 6",
-    category: "left-chest",
-    image: "/images/products/left-chest/left-chest-6.webp",
-  },
-  {
-    title: "Left Chest — Servicios Automotrices",
-    category: "left-chest",
-    image: "/images/products/left-chest/left-chest-servicios-automotrices.webp",
+    image: "/images/products/left-chest/left-chest-conquista-la-negra.webp",
   },
 
   /* ── Jacket Back ── */
