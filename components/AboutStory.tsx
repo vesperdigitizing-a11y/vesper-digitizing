@@ -25,23 +25,35 @@ export default function AboutStory() {
     <section className="bg-white py-16 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
-          {/* Left: Team photo - zoomed to cover border */}
+          {/* Left: office photo with team photo inset */}
           <ScrollReveal variant="left">
-            <div className="group relative aspect-[4/3] overflow-hidden rounded-2xl ring-1 ring-[#e5e7eb] transition-all duration-500 hover:ring-[#c8102e]/30 hover:shadow-2xl translate-y-0 hover:-translate-y-2">
-              <OptimizedImage
-                src="/images/aboutTeam.webp"
-                alt="Vesper Digitizing Team"
-                fill
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover transition-all duration-700 ease-out scale-110 group-hover:scale-125"
-              />
-              <div className="absolute bottom-4 left-4 flex items-center gap-3 rounded-xl bg-[#1a1a1a]/90 px-4 py-3 backdrop-blur-sm transition-all duration-500 group-hover:scale-105 group-hover:bg-[#c8102e]">
-                <span className="font-display text-xl font-extrabold text-[#c8102e] group-hover:text-white transition-colors duration-300">10+</span>
-                <span className="text-[11px] font-semibold uppercase leading-tight tracking-wider text-white">
-                  Years of
-                  <br />
-                  Excellence
-                </span>
+            <div className="relative pb-6 pr-3 sm:pr-5">
+              <div className="group relative aspect-[4/3] overflow-hidden rounded-2xl ring-1 ring-[#e5e7eb] transition-all duration-500 hover:ring-[#c8102e]/30 hover:shadow-2xl translate-y-0 hover:-translate-y-2">
+                <OptimizedImage
+                  src="/images/aboutOffice.webp"
+                  alt="Inside the Vesper Digitizing office"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover transition-all duration-700 ease-out group-hover:scale-105"
+                />
+                <div className="absolute bottom-4 left-4 flex items-center gap-3 rounded-xl bg-[#1a1a1a]/90 px-4 py-3 backdrop-blur-sm transition-all duration-500 group-hover:scale-105 group-hover:bg-[#c8102e]">
+                  <span className="font-display text-xl font-extrabold text-[#c8102e] group-hover:text-white transition-colors duration-300">10+</span>
+                  <span className="text-[11px] font-semibold uppercase leading-tight tracking-wider text-white">
+                    Years of
+                    <br />
+                    Excellence
+                  </span>
+                </div>
+              </div>
+              {/* Inset: team at work - zoomed to cover the photo's own border */}
+              <div className="absolute bottom-0 right-0 aspect-[4/3] w-[38%] overflow-hidden rounded-xl shadow-xl ring-4 ring-white">
+                <OptimizedImage
+                  src="/images/aboutTeam.webp"
+                  alt="Vesper Digitizing team at work"
+                  fill
+                  sizes="(max-width: 1024px) 38vw, 19vw"
+                  className="object-cover scale-110"
+                />
               </div>
             </div>
           </ScrollReveal>
